@@ -25,6 +25,16 @@ import { createMemoryModel } from './memory';
 import { createAccessRoleModel } from './accessRole';
 import { createAclEntryModel } from './aclEntry';
 import { createGroupModel } from './group';
+/* Event Models */
+import { createEventModel } from './event';
+import { createEventTierModel } from './eventTier';
+import { createEventAttendeeModel } from './eventAttendee';
+import { createEventSessionModel } from './eventSession';
+import { createSessionBookingModel } from './sessionBooking';
+import { createCheckInLogModel } from './checkInLog';
+import { createEventEngagementModel } from './eventEngagement';
+import { createEventMessageModel } from './eventMessage';
+import { createCDPPointModel } from './cdpPoint';
 
 /**
  * Creates all database models for all collections
@@ -58,5 +68,15 @@ export function createModels(mongoose: typeof import('mongoose')) {
     AccessRole: createAccessRoleModel(mongoose),
     AclEntry: createAclEntryModel(mongoose),
     Group: createGroupModel(mongoose),
+    /* Event Models */
+    Event: createEventModel(mongoose),
+    EventTier: createEventTierModel(mongoose),
+    EventAttendee: createEventAttendeeModel(mongoose),
+    EventSession: createEventSessionModel(mongoose),
+    SessionBooking: createSessionBookingModel(mongoose),
+    CheckInLog: createCheckInLogModel(mongoose),
+    EventEngagement: createEventEngagementModel(mongoose),
+    EventMessage: createEventMessageModel(mongoose),
+    CDPPoint: createCDPPointModel(mongoose),
   };
 }
